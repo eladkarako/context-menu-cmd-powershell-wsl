@@ -1,0 +1,27 @@
+Windows Registry Editor Version 5.00
+
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Classes\Directory\shell\cmd]
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Classes\Directory\background\shell\cmd]
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Classes\Drive\shell\cmd]
+
+[-HKEY_CURRENT_USER\SOFTWARE\Classes\Directory\shell\cmd]
+[-HKEY_CURRENT_USER\SOFTWARE\Classes\Directory\background\shell\cmd]
+[-HKEY_CURRENT_USER\SOFTWARE\Classes\Drive\shell\cmd]
+
+[-HKEY_CLASSES_ROOT\Directory\shell\cmd]
+[-HKEY_CLASSES_ROOT\Directory\background\shell\cmd]
+[-HKEY_CLASSES_ROOT\Drive\shell\cmd]
+
+;--- not sure if it is an entry that I have created..
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Classes\Directory\shell\cmd2]
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Classes\Directory\background\shell\cmd2]
+[-HKEY_LOCAL_MACHINE\SOFTWARE\Classes\Drive\shell\cmd2]
+
+[-HKEY_CURRENT_USER\SOFTWARE\Classes\Directory\shell\cmd2]
+[-HKEY_CURRENT_USER\SOFTWARE\Classes\Directory\background\shell\cmd2]
+[-HKEY_CURRENT_USER\SOFTWARE\Classes\Drive\shell\cmd2]
+
+[-HKEY_CLASSES_ROOT\Directory\shell\cmd2]
+[-HKEY_CLASSES_ROOT\Directory\background\shell\cmd2]
+[-HKEY_CLASSES_ROOT\Drive\shell\cmd2]
+

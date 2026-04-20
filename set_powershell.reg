@@ -1,0 +1,31 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\background\shell\Powershell]
+"Icon"="powershell.exe,0"
+@="@shell32.dll,-8508"
+;"Extended"=""
+"NoWorkingDirectory"=""
+;"ShowBasedOnVelocityId"=dword:00639bc8
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\background\shell\Powershell\command]
+@="powershell.exe -noexit -WorkingDirectory \"%V\""
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\shell\Powershell]
+"Icon"="powershell.exe,0"
+@="@shell32.dll,-8508"
+;"Extended"=""
+"NoWorkingDirectory"=""
+;"ShowBasedOnVelocityId"=dword:00639bc8
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\shell\Powershell\command]
+@="powershell.exe -noexit -WorkingDirectory \"%V\""
+
+[HKEY_CURRENT_USER\Software\Classes\Drive\shell\Powershell]
+"Icon"="powershell.exe,0"
+@="@shell32.dll,-8508"
+;"Extended"=""
+"NoWorkingDirectory"=""
+;"ShowBasedOnVelocityId"=dword:00639bc8
+
+[HKEY_CURRENT_USER\Software\Classes\Drive\shell\Powershell\command]
+@="powershell.exe -noexit -WorkingDirectory \"%V\""
