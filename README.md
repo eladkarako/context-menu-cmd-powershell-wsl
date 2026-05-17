@@ -174,7 +174,7 @@ what YOU can do:
 
 here are related registry tweaks you might be looking for copy to `.reg` file and double click to embed:  
 
-<4>classic right click context menu in windows 11</h4>
+<h4>classic right click context menu in windows 11</h4>
 
 ```reg
 ;;----------------------------------------------- restores normal right-click context menu. effects W11.
