@@ -1,0 +1,12 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\ContextMenus\menu_command_prompts\shell\Powershell]
+@=""
+"MUIVerb"="@shell32.dll,-8508"
+"Icon"="powershell.exe,0"
+"NoWorkingDirectory"=""
+;"Extended"=""
+;"HideBasedOnVelocityId"=dword:00639bc8
+
+[HKEY_CURRENT_USER\Software\Classes\ContextMenus\menu_command_prompts\shell\Powershell\command]
+@="powershell.exe -noexit -WorkingDirectory \"%V\""

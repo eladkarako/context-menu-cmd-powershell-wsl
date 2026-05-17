@@ -2,14 +2,6 @@ Windows Registry Editor Version 5.00
 
 ;note. you may remove '--distribution Ubuntu' or set it to your distribution name.
 
-[HKEY_CURRENT_USER\Software\Classes\Directory\background\shell\WSL]
-"Icon"="wsl.exe,0"
-@="@wsl.exe,-2"
-;"Extended"=""
-"NoWorkingDirectory"=""
-
-[HKEY_CURRENT_USER\Software\Classes\Directory\background\shell\WSL\command]
-@="wsl.exe --distribution Ubuntu --cd \"%V\""
 
 [HKEY_CURRENT_USER\Software\Classes\Directory\shell\WSL]
 "Icon"="wsl.exe,0"
@@ -19,6 +11,17 @@ Windows Registry Editor Version 5.00
 
 [HKEY_CURRENT_USER\Software\Classes\Directory\shell\WSL\command]
 @="wsl.exe --distribution Ubuntu --cd \"%V\""
+
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\background\shell\WSL]
+"Icon"="wsl.exe,0"
+@="@wsl.exe,-2"
+;"Extended"=""
+"NoWorkingDirectory"=""
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\background\shell\WSL\command]
+@="wsl.exe --distribution Ubuntu --cd \"%V\""
+
 
 [HKEY_CURRENT_USER\Software\Classes\Drive\shell\WSL]
 "Icon"="wsl.exe,0"

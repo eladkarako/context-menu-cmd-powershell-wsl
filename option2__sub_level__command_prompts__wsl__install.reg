@@ -1,0 +1,12 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\ContextMenus\menu_command_prompts\shell\WSL]
+@=""
+"MUIVerb"="@wsl.exe,-2"
+"Icon"="wsl.exe,0"
+"NoWorkingDirectory"=""
+;"Extended"=""
+;"HideBasedOnVelocityId"=dword:00639bc8
+
+[HKEY_CURRENT_USER\Software\Classes\ContextMenus\menu_command_prompts\shell\WSL\command]
+@="wsl.exe --distribution Ubuntu --cd \"%V\""

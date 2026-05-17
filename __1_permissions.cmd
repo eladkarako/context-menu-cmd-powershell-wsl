@@ -11,7 +11,9 @@ goto MAIN
 :PROCEDURE_SET_OWNER_AND_PERMISSIONS
   set "OBJECT_NAME=%~1"
   "PsExec64.exe" -accepteula -nobanner -w "%CD%" -s "%CD%\SetACL.exe" -on "%OBJECT_NAME%" -ot reg -actn setowner -ownr "n:Administrators" -rec cont_obj
+  timeout /t 1 1>nul 2>nul
   "PsExec64.exe" -accepteula -nobanner -w "%CD%" -s "%CD%\SetACL.exe" -on "%OBJECT_NAME%" -ot reg -actn ace -ace "n:Administrators;p:full" -rec cont_obj
+  timeout /t 1 1>nul 2>nul
   echo.
   echo.
   goto :eof

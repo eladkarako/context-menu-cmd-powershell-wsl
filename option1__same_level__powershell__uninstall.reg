@@ -1,0 +1,13 @@
+Windows Registry Editor Version 5.00
+
+
+;--- right click a folder icon
+[-HKEY_CURRENT_USER\Software\Classes\Directory\shell\Powershell]
+
+
+;--- right click in the white area inside a folder (dubbed "background")
+[-HKEY_CURRENT_USER\Software\Classes\Directory\background\shell\Powershell]
+
+
+;--- right click a drive icon
+[-HKEY_CURRENT_USER\Software\Classes\Drive\shell\Powershell]
